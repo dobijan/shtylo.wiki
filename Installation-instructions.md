@@ -1,1 +1,43 @@
-### How to install Shtylo?
+## How to install Shtylo?
+
+### Installing R
+
+To run Shtylo on any machine, one needs to install R first. On a machine running a GNU/Linux distribution this is quite easy, as most distributions have R available through the package manager. You can read [this](http://www.jason-french.com/blog/2013/03/11/installing-r-in-linux/) cool blog post if you get stuck.
+
+On a Windows machine you can download the latest installer from [here](https://cran.r-project.org/bin/windows/base/). If you get stuck please consult [this](https://cran.r-project.org/bin/windows/base/rw-FAQ.html) FAQ page.
+
+Please note, that running Shtylo is recommended on a GNU/Linux machine, as Shiny Server, the recommended medium of deployment supports only GNU/Linux. On a Windows machine one can circumvent this shortcoming by running the Shiny app from RStudio.
+
+### (Optional) Installing RStudio
+
+You don't _need_ RStudio to run Shtylo, but it is highly recommended, if you want to work with the source code, or if you simply want to use it on your local machine, not over a network. Also, it can be used as a host for the Shiny application instead of Shiny Server, which is covered later. RStudio is open source software and can be downloaded from [here](https://www.rstudio.com/products/rstudio/).
+
+If you plan to deploy Shtylo on Windows, you cannot skip this step.
+
+### (Optional) Installing Shiny Server
+
+Installing Shiny Server is highly recommended, if you plan to deploy Shtylo for use over a network. If not, then all you need is RStudio. You can download Shiny Server from [here](https://www.rstudio.com/products/shiny/download-server/). Please read the [Administrator's Guide](http://docs.rstudio.com/shiny-server/) to learn about configuring Shiny Server and hosting Shiny applications.
+
+### Installing MongoDB
+
+MongoDB is Shtylo's database technology of choice. It is required for the application to work, as all corpora are loaded from a Mongo instance. For an installation guide for MongoDB please head over to the official [website](https://docs.mongodb.com/manual/installation/). Please note that Shtylo has been tested only on version 3.0.x, but the features used are not expansive, it should work with literally _any_ version of MongoDB.
+
+### Installing the project's dependencies from CRAN
+
+The project has some package dependencies, which have to be installed before the application can start. As the project doesn't use package management yet (`packrat` is planned in the future) you have to install them one by one, from an R console, either from the shell, or from inside RStudio.
+
+There are four packages that have to be installed:
+* `stylo`
+* `mongolite`
+* `shiny`
+* `shinyBS`
+
+Please consult [this](https://www.r-bloggers.com/installing-r-packages/) blog post about how to install an R package.
+
+### Starting Shtylo
+
+If everything went well, then you are ready to start Shtylo. Start the MongoDB instance before starting Shtylo. If you chose to run the Mongo daemon on a different port than the default (27017), then you need to modify the connection string in `global.R`.
+
+The easiest way to test Shtylo is to run it from RStudio. Please open the project in RStudio and have the `global.R`, `server.R`, or `ui.R` files open. RStudio will recognize it as a Shiny application and will enable to run it as such, opening a browser window. If an error occurs then the RStudio console will be helpful in determining the cause.
+
+If you prefer to test the app from the command line, the use the `runApp` command as described [here](http://shiny.rstudio.com/articles/running.html).
