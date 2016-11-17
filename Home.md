@@ -27,4 +27,4 @@ Not all functionalities of stylo are yet available from the web GUI. Of the five
 * `rolling.delta` - __MISSING__
 * `rolling.classify` - __MISSING__
 
-If you're interested, then please read the installation instructions.
+If you're interested, then please read the [installation instructions](https://github.com/dobijan/shtylo/wiki/Installation-instructions).
