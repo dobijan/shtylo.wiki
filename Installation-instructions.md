@@ -1,5 +1,11 @@
 ## How to install Shtylo?
 
+### Acquire source code from Github
+
+As R, the source language of Shtylo is an interpreted script language, one simply needs to get hold of the source code, no compilation or building is required. The source can be obtained through two methods: either using Git, or in a ZIP archive from the project's Github repository page. If you choose Git, I assume you're familiar with the process. You can user your preferred tool for the job: the Git shell or any graphical option like SourceTree or GitKraken.
+
+If you are unfamiliar with Git, then you can always download the source in a compressed ZIP archive from [here](https://github.com/dobijan/shtylo). Simply choose a branch from the left dropdown and then click the green button and choose `Download ZIP`. For a guide on which branch to choose please consult [this](https://github.com/dobijan/shtylo/wiki/Flavours-of-Shtylo) wiki page.
+
 ### Installing R
 
 To run Shtylo on any machine, one needs to install R first. On a machine running a GNU/Linux distribution this is quite easy, as most distributions have R available through the package manager. You can read [this](http://www.jason-french.com/blog/2013/03/11/installing-r-in-linux/) cool blog post if you get stuck.
