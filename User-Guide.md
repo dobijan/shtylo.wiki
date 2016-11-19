@@ -33,3 +33,28 @@ In this version, only connecting to a collection is supported.
 The connection parameters are specified through the URL query string, and possibly not even handled by the end user. A user can be redirected to this page from somewhere else, where the desired collection can be specified, for example.
 
 The URL string looks like this: `<host>:<port>?database=<database name>&collection=<collection name>`, for example `127.0.0.1:5735?database=shakespeare&collection=demo`.
+
+## On analysis
+
+Currently only the features provided by the ˙stylo˙ function are supported through the GUI. They can be accessed through the Stylometry view:
+
+![Stylometry view](images/select-stylometry-view.PNG)
+
+On the Stylometry view there a 3 main components:
+
+* the Stylometry Log, providing information about events happening related to analysis,
+* the Parameter Sidebar, which enables configuration of `stylo`,
+* and the Results Pane, which holds the results of the analysis: plots, tables, and lists of words.
+
+The parameter sidebar will not be covered in depth, as these parameters are taken directly from the [guide](https://docs.google.com/viewer?a=v&pid=sites&srcid=ZGVmYXVsdGRvbWFpbnxjb21wdXRhdGlvbmFsc3R5bGlzdGljc3xneDpmM2U3OGUzZTM2YjkyYzM) for stylo, which I encourage you to read.
+
+Some description is in order, however. I categorized the parameters into 7 tabs:
+* **Input & Language**: concerned with input format of texts and their language
+* **Features**: choose between word or character n-grams, n-gram size, case preservation
+* **Most Frequent Words**: how many MFW's to use during analysis, should there be more runs for a BCT?
+* **Culling**: how many MFW's to cull during analysis, should there be more runs for a BCT?
+* **Statistics**: select the statistical method to use, as well as configure it
+* **Sampling**: select sampling method and configure it
+* **Output**: configure the output plot parameters
+
+This more or less follows the layout of parameters on the original stylo GUI, but there are exceptions.
