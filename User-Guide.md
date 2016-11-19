@@ -10,19 +10,19 @@ Let's talk a bit about how Shtylo organizes texts. Shtylo runs atop MongoDB, whi
 
 Now let's see how to connect to a database / collection pair. Please note, that if the given pair does not exist, it will be created by Shtylo upon first uploading texts into the collection. Go to the Database view:
 
-[[/images/select-database-view.png]]
+[[images//select-database-view.png]]
 
 There you can see a connection dialog, which enables you to specify the connection parameters:
 
-[[/images/connection-dialog.png]]
+[[images//connection-dialog.png]]
 
 Click on the connect button, and a similar sight should appear:
 
-[[/images/connection-successful.png]]
+[[images//connection-successful.png]]
 
 Suppose this is a new collection, we should upload files into it now. Clicj on the "Browse" button and select some text files, which will comprise a corpus.
 
-[[/images/select-files.png]]
+[[images//select-files.png]]
 
 After the files have been chose, the Upload button can be used to transfer them into the database.
 
