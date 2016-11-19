@@ -46,6 +46,8 @@ On the Stylometry view there a 3 main components:
 * the Parameter Sidebar, which enables configuration of `stylo`,
 * and the Results Pane, which holds the results of the analysis: plots, tables, and lists of words.
 
+### Parameter Sidebar
+
 The parameter sidebar will not be covered in depth, as these parameters are taken directly from the [guide](https://docs.google.com/viewer?a=v&pid=sites&srcid=ZGVmYXVsdGRvbWFpbnxjb21wdXRhdGlvbmFsc3R5bGlzdGljc3xneDpmM2U3OGUzZTM2YjkyYzM) for stylo, which I encourage you to read.
 
 Some description is in order, however. I categorized the parameters into 7 tabs:
@@ -58,3 +60,14 @@ Some description is in order, however. I categorized the parameters into 7 tabs:
 * **Output**: configure the output plot parameters
 
 This more or less follows the layout of parameters on the original stylo GUI, but there are exceptions.
+
+Having configured stylo, please click the "Run Stylo" button:
+
+!(Run Stylo)[images/parameter-sidebar.PNG]
+
+Progress is signalled by a Shiny progress bar, which can be seen in the bottom right corner of the browser window. Shtylo tries to give meaningful feedback on the progress of the job, but this is limited by the synchronous nature of stylo.
+
+!(Stylo progress)[images/stylo-progress.PNG]
+
+### Results Pane
+
