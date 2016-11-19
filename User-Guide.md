@@ -1,0 +1,1 @@
+This page describes the usage of Shtylo. Both [flavours](https://github.com/dobijan/shtylo/wiki/Flavours-of-Shtylo) are covered. This page will be updated as new features, or flavours are added to the project.
