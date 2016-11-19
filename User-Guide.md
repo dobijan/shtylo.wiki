@@ -1,1 +1,31 @@
-This page describes the usage of Shtylo. Both [flavours](https://github.com/dobijan/shtylo/wiki/Flavours-of-Shtylo) are covered. This page will be updated as new features, or flavours are added to the project.
+This page describes the usage of Shtylo. Both [flavours](https://github.com/dobijan/shtylo/wiki/Flavours-of-Shtylo) are covered. The page will be updated as new features, or flavours are added to the project.
+
+## On corpora
+
+Before we can run analyses, we need texts to run the analyses on. In this section I will cover uploading texts through Shtylo and choosing a collection (corpus) for use.
+
+Let's talk a bit about how Shtylo organizes texts. Shtylo runs atop MongoDB, which means that the texts are loaded into collections, and collections always belong to databases. The important part is that, when texts are uploaded, they are always uploaded into a collection. When Shtylo invokes stylo, texts from the current connected collection are passed over for parsing, which means that one collection of texts means one batch of texts which will be analysed together. That is, for all intents and purposes in the context of Shtylo, a MongoDB collection is equal to a corpus. Corpora can be organized by database (well, they have to be), but the organizational idea behind it is not used by the software in any way. This means that you can use one database for all your corpora, or you can organize them by creator, by experiment, or by any other method, as you have complete freedom on that part.
+
+### Full access version
+
+Now let's see how to connect to a database / collection pair. Please note, that if the given pair does not exist, it will be created by Shtylo upon first uploading texts into the collection. Go to the Database view:
+
+[[images/select-database-view.png]]
+
+There you can see a connection dialog, which enables you to specify the connection parameters:
+
+[[images/connection-dialog.png]]
+
+Click on the connect button, and a similar sight should appear:
+
+[[images/connection-successful.png]]
+
+Suppose this is a new collection, we should upload files into it now. Clicj on the "Browse" button and select some text files, which will comprise a corpus.
+
+[[images/select-files.png]]
+
+After the files have been chose, the Upload button can be used to transfer them into the database.
+
+### Read-only access
+
+In this version, only connecting to a collection is supported.
