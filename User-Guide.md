@@ -79,6 +79,6 @@ The Results Pane holds the result of the stylo invocation. You can access the
 * all features 
 * and used features.
 
-All data are available for download by clicking the "Download" link on the respective zab of the Results Pane. The plot is available in all formats supported by stylo. Tabular data is converted by Shtylo into CSV format for further analysis by the interested. CSV files are remarkably easy to handle in R.
+All data are available for download by clicking the "Download" link on the respective tab of the Results Pane. The plot is available in all formats supported by stylo. Tabular data is converted by Shtylo into CSV format for further analysis by the interested.
 
 ![Results Pane](images/results-pane.PNG)
