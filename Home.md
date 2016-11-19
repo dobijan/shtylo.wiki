@@ -4,7 +4,7 @@ This is the homepage of the project's wiki. If you'd like to know more about Sht
 
 ### What is Shtylo?
 
-Shtylo is a web application written in [R](https://www.r-project.org/about.html) and more specifically, RStudio's [Shiny](http://shiny.rstudio.com/). It's purpose is to provide a friendly and efficient interface for the usage of [stylo](https://cran.r-project.org/web/packages/stylo/index.html), R's stylometry package. Stylo can also be found here on [Github](https://github.com/computationalstylistics/stylo).
+Shtylo is a web application written in [R](https://www.r-project.org/about.html) and more specifically, RStudio's [Shiny](http://shiny.rstudio.com/). It's purpose is to provide a friendly and efficient interface for the usage of [stylo](https://cran.r-project.org/web/packages/stylo/index.html), R's stylometry package. Stylo can also be found here on [Github](https://github.com/computationalstylistics/stylo). Shtylo enables users to use stylo as a web application, hosted on a central machine and sitting atop a central corpus database and accessible to many users from several machines.
 
 ### What is stylo?
 
