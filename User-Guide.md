@@ -63,11 +63,11 @@ This more or less follows the layout of parameters on the original stylo GUI, bu
 
 Having configured stylo, please click the "Run Stylo" button:
 
-!(Run Stylo)[images/parameter-sidebar.PNG]
+![Run Stylo](images/parameter-sidebar.PNG)
 
 Progress is signalled by a Shiny progress bar, which can be seen in the bottom right corner of the browser window. Shtylo tries to give meaningful feedback on the progress of the job, but this is limited by the synchronous nature of stylo.
 
-!(Stylo progress)[images/stylo-progress.PNG]
+![Stylo progress](images/stylo-progress.PNG)
 
 ### Results Pane
 
