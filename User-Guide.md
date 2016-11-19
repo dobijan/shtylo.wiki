@@ -29,3 +29,7 @@ After the files have been chose, the Upload button can be used to transfer them 
 ### Read-only access
 
 In this version, only connecting to a collection is supported.
+
+The connection parameters are specified through the URL query string, and possibly not even handled by the end user. A user can be redirected to this page from somewhere else, where the desired collection can be specified, for example.
+
+The URL string looks like this: `<host>:<port>?database=<database name>&collection=<collection name>`, for example `127.0.0.1:5735?database=shakespeare&collection=demo`.
