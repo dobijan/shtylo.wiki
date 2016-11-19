@@ -14,15 +14,15 @@ Now let's see how to connect to a database / collection pair. Please note, that 
 
 There you can see a connection dialog, which enables you to specify the connection parameters:
 
-[[images//connection-dialog.png]]
+![Connection Dialog](images/connection-dialog.PNG)
 
 Click on the connect button, and a similar sight should appear:
 
-[[images//connection-successful.png]]
+![Connection Successful](images//connection-successful.PNG)
 
 Suppose this is a new collection, we should upload files into it now. Clicj on the "Browse" button and select some text files, which will comprise a corpus.
 
-[[images//select-files.png]]
+![Select Files](images/select-files.PNG)
 
 After the files have been chose, the Upload button can be used to transfer them into the database.
 
