@@ -18,11 +18,11 @@ There you can see a connection dialog, which enables you to specify the connecti
 
 Click on the connect button, and a similar sight should appear:
 
-![Connection Successful](images//connection-successful.PNG)
+![Connection Successful](images/connection-successful.PNG)
 
-Suppose this is a new collection, we should upload files into it now. Clicj on the "Browse" button and select some text files, which will comprise a corpus.
+Suppose this is a new collection, we should upload files into it now. Clic on the "Browse" button and select some text files, which will comprise a corpus.
 
-![Select Files](images/select-files.PNG)
+![Select Files](images/selec-files.PNG)
 
 After the files have been chose, the Upload button can be used to transfer them into the database.
 
