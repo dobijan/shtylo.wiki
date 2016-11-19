@@ -40,4 +40,4 @@ If everything went well, then you are ready to start Shtylo. Start the MongoDB i
 
 The easiest way to test Shtylo is to run it from RStudio. Please open the project in RStudio and have the `global.R`, `server.R`, or `ui.R` files open. RStudio will recognize it as a Shiny application and will enable to run it as such, opening a browser window. If an error occurs then the RStudio console will be helpful in determining the cause.
 
-If you prefer to test the app from the command line, the use the `runApp` command as described [here](http://shiny.rstudio.com/articles/running.html).
+If you prefer to test the app from the command line, then use the `runApp` command as described [here](http://shiny.rstudio.com/articles/running.html).
