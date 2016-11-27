@@ -24,6 +24,11 @@ If you plan to deploy Shtylo on Windows, you cannot skip this step.
 
 Installing Shiny Server is highly recommended, if you plan to deploy Shtylo for use over a network. If not, then all you need is RStudio. You can download Shiny Server from [here](https://www.rstudio.com/products/shiny/download-server/). Please read the [Administrator's Guide](http://docs.rstudio.com/shiny-server/) to learn about configuring Shiny Server and hosting Shiny applications.
 
+If you don't want to read the Administrator's Guide, then here's a quick rundown:
+- Assuming default configuration, your Shiny apps have to be hosted in the `/srv/shiny-server/<app folder>` directory.
+- Let's assume you want to host Shtylo, then you should put the application code directly into `/srv/shiny-server/shtylo`, for example. This means `ui.R` and `server.R` are direct children of this folder.
+- Now, assuming Shiny Server is running (depending on your distribution use systemd, upstart or init.d to start it), we can access Shtylo from the browser using the default port (3838): `localhost:3838/shtylo/`, if accessed from the machine running Shiny Server.
+
 ### Installing MongoDB
 
 MongoDB is Shtylo's database technology of choice. It is required for the application to work, as all corpora are loaded from a Mongo instance. For an installation guide for MongoDB please head over to the official [website](https://docs.mongodb.com/manual/installation/). Please note that Shtylo has been tested only on version 3.0.x, but the features used are not expansive, it should work with literally _any_ version of MongoDB.
