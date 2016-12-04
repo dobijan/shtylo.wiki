@@ -48,7 +48,7 @@ Please consult [this](https://www.r-bloggers.com/installing-r-packages/) blog po
 
 ### (Optional) Configuring Shtylo
 
-Shtylo can be configured through the `.shiny_app.conf` properties file found in the `src` folder. If the default values are unsatisfactory, then you only need to modify them here: options like the database connection string, or the workspace directory can be set. Please follow the format already present in the default version of the properties file. When updating the repository contents from Github, you may want to make a backup of your own properties. You can test whether you properties have been loaded successfully by reading the console output of the app during startup.
+Shtylo can be configured through the `.shiny_app.conf` properties file found in the `src` folder. If the default values are unsatisfactory, then you only need to modify them here: options like the database connection string, or the workspace directory can be set. Please follow the format already present in the default version of the properties file. When updating the repository contents from Github, you may want to make a backup of your own properties. You can test whether your properties have been loaded successfully by reading the console output of the app during startup.
 
 ### Starting Shtylo
 
