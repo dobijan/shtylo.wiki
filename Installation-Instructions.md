@@ -48,11 +48,11 @@ Please consult [this](https://www.r-bloggers.com/installing-r-packages/) blog po
 
 ### (Optional) Configuring Shtylo
 
-Shtylo can be configured through the `.shiny_app.conf` properties file found in the `src` folder. If the default values are unsatisfactory, then you only need to modify them here: options like the database connection string, or the workspace directory can be set. Please follow the format already present in the defaULT 
+Shtylo can be configured through the `.shiny_app.conf` properties file found in the `src` folder. If the default values are unsatisfactory, then you only need to modify them here: options like the database connection string, or the workspace directory can be set. Please follow the format already present in the default version of the properties file. When updating the repository contents from Github, you may want to make a backup of your own properties. You can test whether you properties have been loaded successfully by reading the console output of the app during startup.
 
 ### Starting Shtylo
 
-If everything went well, then you are ready to start Shtylo. Start the MongoDB instance before starting Shtylo. If you chose to run the Mongo daemon on a different port than the default (27017), then you need to modify the connection string in `global.R`.
+If everything went well, then you are ready to start Shtylo. Start the MongoDB instance before starting Shtylo. If you chose to run the Mongo daemon on a different port than the default (27017), then you need to modify the connection string in `.shiny_app.conf`.
 
 The easiest way to test Shtylo is to run it from RStudio. Please open the project in RStudio and have the `global.R`, `server.R`, or `ui.R` files open. RStudio will recognize it as a Shiny application and will enable to run it as such, opening a browser window. If an error occurs then the RStudio console will be helpful in determining the cause.
 
