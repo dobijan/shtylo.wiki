@@ -26,7 +26,7 @@ Installing Shiny Server is highly recommended, if you plan to deploy Shtylo for 
 
 If you don't want to read the Administrator's Guide, then here's a quick rundown:
 - Assuming default configuration, your Shiny apps have to be hosted in the `/srv/shiny-server/<app folder>` directory.
-- Let's assume you want to host Shtylo, then you should put the application code directly into `/srv/shiny-server/shtylo`, for example. This means `ui.R` and `server.R` are direct children of this folder.
+- Let's assume you want to host Shtylo, then you should put the application code (the contents of the `src` directory) directly into `/srv/shiny-server/shtylo`, for example. This means `ui.R` and `server.R` are direct children of this folder.
 - Now, assuming Shiny Server is running (depending on your distribution use systemd, upstart or init.d to start it), we can access Shtylo from the browser using the default port (3838): `localhost:3838/shtylo/`, if accessed from the machine running Shiny Server.
 
 ### Installing MongoDB
