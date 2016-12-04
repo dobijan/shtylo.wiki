@@ -42,8 +42,13 @@ There are four packages that have to be installed:
 * `mongolite`
 * `shiny`
 * `shinyBS`
+* `properties`
 
 Please consult [this](https://www.r-bloggers.com/installing-r-packages/) blog post about how to install an R package.
+
+### (Optional) Configuring Shtylo
+
+Shtylo can be configured through the `.shiny_app.conf` properties file found in the `src` folder. If the default values are unsatisfactory, then you only need to modify them here: options like the database connection string, or the workspace directory can be set. Please follow the format already present in the defaULT 
 
 ### Starting Shtylo
 
